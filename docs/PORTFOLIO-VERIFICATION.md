@@ -27,3 +27,5 @@ Not yet fully portfolio-ready under the requested acceptance gate. Review/merge 
 
 ## Evidence
 `/workspace/reports/unity/build.log`, `clean-install-final.log`, `dependency-audit.json`, `dependency-audit-after.json`, `lint.log`, `browser.json`, `browser-before-contrast.json`, `lighthouse-mobile.json`, `lighthouse-mobile-after.json`, `lighthouse-final.json` (when completed). Harness `/workspace/qa-tools/unity-check.cjs` uses Playwright + axe; Chromium /usr/bin/chromium. No private source or personal records included in screenshots.
+
+Final local Lighthouse run: performance 73, accessibility 100, best-practices 100, SEO 100, LCP 1.9s. Accessibility score improved from 96 to 100 in this audit; separate axe checks still report contrast findings outside the Lighthouse observation state, so this is not a claim of complete WCAG conformance. Final route checks: no horizontal overflow at either viewport and modal focus checks pass.
