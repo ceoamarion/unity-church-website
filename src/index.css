@@ -514,4 +514,4 @@ ul, ol {
 }
 
 /* Prevent offscreen animation transforms from widening narrow viewports. */
-.app { overflow-x: clip; }
+.app { overflow-x: clip; --color-text-muted: #686868; }
