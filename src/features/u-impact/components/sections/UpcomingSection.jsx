@@ -104,7 +104,7 @@ export default function UpcomingSection() {
                   fontSize: '0.7rem', 
                   fontWeight: 700, 
                   letterSpacing: '0.15em', 
-                  color: event.isConfirmedNext ? 'var(--accent-gold)' : 'var(--text-muted)' 
+                  color: event.isConfirmedNext ? 'var(--accent-gold)' : 'var(--text-secondary)'
                 }}>
                   {event.dateBox.top}
                 </span>

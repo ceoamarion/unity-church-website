@@ -13,7 +13,7 @@ export default function Give() {
       <div className="container container--content">
         <div className="give__header text-center">
           <FadeSection direction="up" delay={0}>
-            <span className="text-label" style={{ color: 'var(--color-accent)' }}>
+            <span className="text-label" style={{ color: '#855736' }}>
               Generosity & Faith
             </span>
           </FadeSection>

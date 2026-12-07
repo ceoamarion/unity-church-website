@@ -14,7 +14,7 @@ export default function Visit() {
       <div className="container">
         <div className="visit__header text-center">
           <FadeSection direction="up" delay={0}>
-            <span className="text-label" style={{ color: 'var(--color-accent)' }}>
+            <span className="text-label" style={{ color: '#855736' }}>
               Plan Your Visit
             </span>
           </FadeSection>
