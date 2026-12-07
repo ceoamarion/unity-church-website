@@ -68,7 +68,7 @@ export default function Pastor() {
               </FadeSection>
 
               <FadeSection direction="up" delay={0.5}>
-                <p className="text-body text-muted pastor__bio">
+                <p className="text-body pastor__bio">
                   At Unity Christian Church, leadership is rooted in service and community impact. 
                   Led by Pastor TJ Grooms, our pastoral and ministry teams are dedicated to building up 
                   families, equipping believers, serving our neighborhood, and cultivating an environment of 

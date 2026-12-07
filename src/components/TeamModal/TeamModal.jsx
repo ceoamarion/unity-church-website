@@ -19,6 +19,10 @@ export default function TeamModal({ isOpen, onClose }) {
       return;
     }
 
+    const trigger = document.activeElement;
+    const dialog = backdropRef.current;
+    dialog?.querySelector('button')?.focus();
+
     // Save previous document scroll styles
     const originalBodyOverflow = document.body.style.overflow;
     const originalHtmlOverflow = document.documentElement.style.overflow;
@@ -37,6 +41,19 @@ export default function TeamModal({ isOpen, onClose }) {
     const handleKeyDown = (e) => {
       if (e.key === 'Escape') {
         onClose();
+      }
+      if (e.key === 'Tab') {
+        const focusable = [...dialog.querySelectorAll('button, a[href], input, select, textarea, [tabindex="0"]')]
+          .filter(element => !element.disabled && element.getClientRects().length > 0);
+        const first = focusable[0];
+        const last = focusable.at(-1);
+        if (e.shiftKey && (document.activeElement === first || !dialog.contains(document.activeElement))) {
+          e.preventDefault();
+          last?.focus();
+        } else if (!e.shiftKey && (document.activeElement === last || !dialog.contains(document.activeElement))) {
+          e.preventDefault();
+          first?.focus();
+        }
       }
     };
 
@@ -85,6 +102,7 @@ export default function TeamModal({ isOpen, onClose }) {
     }
 
     return () => {
+      trigger?.focus();
       // Restore previous document scroll styles
       document.body.style.overflow = originalBodyOverflow;
       document.documentElement.style.overflow = originalHtmlOverflow;
@@ -150,12 +168,11 @@ export default function TeamModal({ isOpen, onClose }) {
         </div>
 
         {/* Category Filters */}
-        <div className="team-modal__filters" role="tablist">
+        <div className="team-modal__filters" role="group" aria-label="Filter team by ministry">
           {TEAM_CATEGORIES.map((cat) => (
             <button
               key={cat}
-              role="tab"
-              aria-selected={activeCategory === cat}
+              aria-pressed={activeCategory === cat}
               className={`team-modal__filter-btn ${activeCategory === cat ? 'team-modal__filter-btn--active' : ''}`}
               onClick={() => setActiveCategory(cat)}
             >

@@ -128,6 +128,8 @@ export default function ImpactVideoScrubber({ progress = 0, isReducedMotion = fa
 
     // Create offscreen video element (never added to layout)
     const video = document.createElement('video');
+    video.setAttribute('aria-hidden', 'true');
+    video.tabIndex = -1;
     video.src = FULL_SCENE_CONFIG.src;
     video.muted = true;
     video.playsInline = true;

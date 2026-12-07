@@ -97,9 +97,9 @@ export default function Footer({ onGetInvolvedClick }) {
 
           {/* Pillars */}
           <div>
-            <h4 className="font-editorial" style={{ fontSize: '0.75rem', letterSpacing: '0.12em', textTransform: 'uppercase', color: 'var(--accent-gold-light)', marginBottom: '1.25rem' }}>
+            <h2 className="font-editorial" style={{ fontSize: '0.75rem', letterSpacing: '0.12em', textTransform: 'uppercase', color: 'var(--accent-gold-light)', marginBottom: '1.25rem' }}>
               Pillars & Focus
-            </h4>
+            </h2>
             <div style={{ display: 'flex', flexDirection: 'column', gap: '0.65rem' }}>
               <a href="#pillars" style={{ color: 'var(--text-secondary)', fontSize: '0.875rem', textDecoration: 'none' }}>Unity Youth Camp</a>
               <a href="#pillars" style={{ color: 'var(--text-secondary)', fontSize: '0.875rem', textDecoration: 'none' }}>Community Wide Baby Shower</a>
@@ -111,9 +111,9 @@ export default function Footer({ onGetInvolvedClick }) {
 
           {/* Exploration */}
           <div>
-            <h4 className="font-editorial" style={{ fontSize: '0.75rem', letterSpacing: '0.12em', textTransform: 'uppercase', color: 'var(--accent-gold-light)', marginBottom: '1.25rem' }}>
+            <h2 className="font-editorial" style={{ fontSize: '0.75rem', letterSpacing: '0.12em', textTransform: 'uppercase', color: 'var(--accent-gold-light)', marginBottom: '1.25rem' }}>
               Explore Platform
-            </h4>
+            </h2>
             <div style={{ display: 'flex', flexDirection: 'column', gap: '0.65rem' }}>
               <a href="#cinematic-intro" style={{ color: 'var(--text-secondary)', fontSize: '0.875rem', textDecoration: 'none' }}>01 / The Beginning (3D)</a>
               <a href="#stories" style={{ color: 'var(--text-secondary)', fontSize: '0.875rem', textDecoration: 'none' }}>Stories of Transformation</a>
@@ -124,9 +124,9 @@ export default function Footer({ onGetInvolvedClick }) {
 
           {/* Newsletter / Stay Connected */}
           <div>
-            <h4 className="font-editorial" style={{ fontSize: '0.75rem', letterSpacing: '0.12em', textTransform: 'uppercase', color: 'var(--accent-gold-light)', marginBottom: '1.25rem' }}>
+            <h2 className="font-editorial" style={{ fontSize: '0.75rem', letterSpacing: '0.12em', textTransform: 'uppercase', color: 'var(--accent-gold-light)', marginBottom: '1.25rem' }}>
               Impact Dispatch
-            </h4>
+            </h2>
             <p className="font-sans" style={{ fontSize: '0.8125rem', color: 'var(--text-muted)', marginBottom: '0.85rem' }}>
               Receive monthly dispatches highlighting community outcomes and new volunteer opportunities.
             </p>

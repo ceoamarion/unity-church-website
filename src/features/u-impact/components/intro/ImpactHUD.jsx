@@ -59,7 +59,7 @@ export default function ImpactHUD({
           className={`hud-control-btn glass-panel ${isAudioActive ? 'active-audio' : ''}`}
           onClick={handleAudioToggle}
           title={isAudioActive ? "Mute Atmospheric Soundscape" : "Enable Atmospheric Soundscape"}
-          aria-label="Toggle Soundscape"
+          aria-label={isAudioActive ? "Sound on: mute soundscape" : "Audio: enable soundscape"}
         >
           {isAudioActive ? <Volume2 size={16} /> : <VolumeX size={16} />}
           <span className="hud-btn-text font-editorial">
@@ -76,7 +76,7 @@ export default function ImpactHUD({
           className={`hud-control-btn glass-panel ${isReducedMotion ? 'active-motion' : ''}`}
           onClick={() => setIsReducedMotion(!isReducedMotion)}
           title="Toggle Reduced Motion"
-          aria-label="Toggle Reduced Motion"
+          aria-label={isReducedMotion ? "Static: enable 3D motion" : "3D motion: use static view"}
         >
           <Eye size={16} />
           <span className="hud-btn-text font-editorial">
