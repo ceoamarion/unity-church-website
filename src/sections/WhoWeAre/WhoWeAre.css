@@ -30,7 +30,7 @@
 
 /* Accent word highlight */
 .who-we-are__headline-accent {
-  color: var(--color-accent);
+  color: #855736;
 }
 
 /* Divider */
@@ -50,7 +50,7 @@
   font-weight: 600;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: var(--color-accent);
+  color: #855736;
   margin-bottom: var(--space-md);
 }
 
